@@ -11,10 +11,15 @@ Netlify 每次部署都是「整個網站的快照」。用舊資料夾部署，
 4. 部署時必須上傳整個資料夾（含 netlify/、netlify.toml、package.json、public/），不能只上傳 public/，否則 API 會消失。
 
 ## 二、資料夾結構
-- public/ 網站檔案（發布目錄）。頁面：/（首頁）、news、story、menu、order、media、blog、member、join、franchise，各為 資料夾/index.html
-- public/assets/ site.css、site.js（資料與共用功能）、track.js（GA4 事件追蹤）、blog.js（部落格）、img/、menu/
+- public/ 網站檔案（發布目錄）。頁面：/（首頁）、news、story、menu、order、media、blog、member、join、investor（投資人專區）、franchise、voucher（企業專屬餐券），各為 資料夾/index.html
+- public/assets/ site.css、site.js（資料與共用功能）、nav.js（主選單收合，無追蹤）、track.js（GA4 事件追蹤）、blog.js（部落格）、voucher.js（企業餐券洽詢文字整理，不送出資料）、img/、menu/
 - netlify/functions/posts.mts 與 netlify/lib/posts-core.mts：部落格 API（/api/posts）
 - API說明.md：API 欄位與範例
+- 頁首選單與頁尾在每一頁各有一份，修改時 12 頁要一起改
+- 會員集點制度尚未上線：會員頁只是規則預告，上線前不可寫成可累點、查詢或兌換
+- 企業專屬餐券（/voucher/）每張面額 NT$200，僅限企業客戶，尚未發行。使用期限、最低訂購量、折扣、付款、交付、適用門市與餐點、找零、退款等條款都未定案，負責人核准前不可寫出。不可和會員點數兌換的 NT$200 優惠券混為一談
+- 企業餐券洽詢表單只在瀏覽器內整理文字，沒有收件後端；接上正式收件功能前，不可寫成「已送出」
+- 投資人專區不可放營收、獲利、投報率、回本期或募資條件
 
 ## 三、不可違反的限制
 - GA4 只用 gtag 直連，ID G-TJKXH480MP，每頁一份。不要加第二個 GA4 或 GTM。
