@@ -23,20 +23,27 @@ function videoCard(u,title){
 function paragraphs(text,host){
  String(text).split(/\n{2,}/).forEach(function(blk){if(!blk.trim())return;var p=el("p");blk.split("\n").forEach(function(line,i){if(i)p.appendChild(document.createElement("br"));p.appendChild(document.createTextNode(line))});host.appendChild(p)})}
 function setMeta(t){document.title=t?t+"｜丼品香部落格":"部落格｜丼品香"}
+function getJson(u){return fetch(u,{headers:{accept:"application/json"}}).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function list(){
  setMeta("");
- fetch("/api/posts",{headers:{accept:"application/json"}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-  view.textContent="";var ps=d.posts||[];
-  if(!ps.length){view.appendChild(el("p","hint","目前還沒有文章，敬請期待。"));return}
+ var apiFailed=false;
+ Promise.all([
+  getJson("/blog/posts.json").catch(function(){return {posts:[]}}),
+  getJson("/api/posts").catch(function(){apiFailed=true;return {posts:[]}})
+ ]).then(function(r){
+  view.textContent="";var seen={},ps=[];
+  (r[0].posts||[]).concat(r[1].posts||[]).forEach(function(p){if(p&&p.slug&&!seen[p.slug]){seen[p.slug]=1;ps.push(p)}});
+  ps.sort(function(a,b){return a.date<b.date?1:-1});
+  if(!ps.length){view.appendChild(el("p","hint",apiFailed?"文章暫時無法載入，請稍後再試。":"目前還沒有文章，敬請期待。"));return}
   var g=el("div","devs");
   ps.forEach(function(p){
-   var a=el("a","dev blogcard");a.href="?p="+encodeURIComponent(p.slug);
+   var a=el("a","dev blogcard");a.href=p.url||("?p="+encodeURIComponent(p.slug));
    var cv=safeImg(p.cover);if(cv){var im=el("img");im.src=cv;im.alt="";im.loading="lazy";a.appendChild(im)}
    a.appendChild(el("b",null,p.title));a.appendChild(el("span",null,fmt(p.date)+(p.tags&&p.tags.length?"・"+p.tags.join("、"):"")));
    if(p.summary)a.appendChild(el("span","full",p.summary));
    g.appendChild(a)});
   view.appendChild(g)
- }).catch(function(){view.textContent="";view.appendChild(el("p","hint","文章暫時無法載入，請稍後再試。"))})}
+ })}
 function one(slug){
  fetch("/api/posts/"+encodeURIComponent(slug),{headers:{accept:"application/json"}}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){
   var p=d.post;setMeta(p.title);view.textContent="";
