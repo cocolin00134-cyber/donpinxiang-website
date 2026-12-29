@@ -386,6 +386,8 @@ body.nobar{padding-bottom:0}
 .tlink{color:var(--ink);font-weight:700;text-decoration:none}
 .tlink:hover{color:var(--accent)}
 .btn.gold{background:var(--color-gold);color:var(--color-brown)}
+.btn.sec{background:#F3EEE6;color:var(--color-brown)}
+.btn.sec:hover{background:var(--color-sand)}
 .dhero{background:var(--bg)}
 .dhero-in{max-width:var(--w);margin:0 auto;padding:56px 20px 64px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
 .dhero h1{margin:0 0 22px;font-size:clamp(40px,6.2vw,76px);line-height:1.25;letter-spacing:.02em;font-weight:700}
@@ -394,7 +396,7 @@ body.nobar{padding-bottom:0}
 .dhero .btn{padding:14px 28px;font-size:16px}
 .where{margin:26px 0 0;color:var(--mute);letter-spacing:.2em;font-size:14px}
 .dplate{justify-self:center;width:min(100%,460px);aspect-ratio:1;border-radius:50%;background:var(--color-sand);padding:10%}
-.dring{width:100%;height:100%;border-radius:50%;background:var(--color-paper);padding:7%}
+.dring{width:100%;height:100%;border-radius:50%;background:var(--color-paper);padding:12%}
 .dring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:#fff}
 .dband{background:var(--color-brown);color:var(--color-ivory)}
 .dband-in{max-width:var(--w);margin:0 auto;padding:22px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}
