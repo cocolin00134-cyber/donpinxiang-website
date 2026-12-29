@@ -38,3 +38,10 @@ Netlify 每次部署都是「整個網站的快照」。用舊資料夾部署，
 三重雙園店 新北市三重區雙園街105號 0963-571-849 11:00–14:00／16:30–02:00 LINE @469wmrul
 基隆新豐店 基隆市中正區新豐街283號 0936-366-397 11:00–21:00 LINE @621eyvui
 板橋新埔店 新北市板橋區莊敬路210號 0970-396-273 11:00–21:00 LINE @688bncqk
+
+## 六、設計 Token（視覺改版第一階段，public/assets/site.css 最上方 :root）
+- 品牌色：--color-ivory #F5F0E7（背景）、--color-brown #4A3028（文字）、--color-red #9A4437（主色／按鈕／連結）、--color-gold #B18C5A（霧金，目前只定義、尚未使用；對比度僅 2.7:1，只能用於裝飾，不可用於文字）
+- 字體：--font-serif（Noto Serif TC，h1～h3）、--font-sans（Noto Sans TC，內文）、--font-latin（Cormorant Garamond，英文小標）。字體由每頁 <head> 的 Google Fonts 連結載入，失敗時退回系統字體。
+- 語意變數沿用原名稱：--bg、--ink、--accent、--mute、--card、--line。要改顏色請改 token，不要在樣式裡寫死色碼。
+- 深色模式（prefers-color-scheme: dark）維持原有色票，尚未依 Figma 調整。
+- 間距、圓角、按鈕尺寸、卡片樣式尚未改動，等負責人確認 PNG 設計稿後再做。
