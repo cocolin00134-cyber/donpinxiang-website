@@ -1,6 +1,30 @@
 {
  "posts": [
   {
+   "slug": "donpinxiang-curry-guide",
+   "title": "咖哩飯怎麼選？丼品香咖哩飯與咖哩烏龍麵特色一次看",
+   "summary": "整理丼品香 11 款咖哩飯與 2 款烏龍麵的特色與官網描述，依口味與口感幫你挑，也說明加購起司與點餐方式。",
+   "date": "2026-12-30T08:51:00+08:00",
+   "tags": [
+    "咖哩飯",
+    "烏龍麵",
+    "菜單"
+   ],
+   "url": "/blog/posts/donpinxiang-curry-guide/"
+  },
+  {
+   "slug": "donpinxiang-donburi-guide",
+   "title": "丼飯怎麼選？丼品香丼飯特色一次看",
+   "summary": "整理丼品香 9 款丼飯的特色與官網描述，依想吃的口感幫你挑，也說明紅藜麥飯、加購起司與點餐方式。",
+   "date": "2026-12-30T08:45:00+08:00",
+   "tags": [
+    "丼飯",
+    "菜單",
+    "點餐"
+   ],
+   "url": "/blog/posts/donpinxiang-donburi-guide/"
+  },
+  {
    "slug": "donpinxiang-order-delivery-guide",
    "title": "三重、基隆、板橋丼飯咖哩飯怎麼點？營業時間、外送與點餐方式整理",
    "summary": "整理丼品香三間門市的地址、電話、營業時間，以及外送門檻與點餐方式（官網、LINE、電話、外送平台），讓你一次看懂。",
