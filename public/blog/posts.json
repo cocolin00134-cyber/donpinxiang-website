@@ -1,6 +1,30 @@
 {
  "posts": [
   {
+   "slug": "donpinxiang-dessert-drinks-guide",
+   "title": "丼品香的甜品與飲品有哪些？",
+   "summary": "整理丼品香菜單上的甜品與飲品品項，以及餐搭飲料或組合折 10 元的資訊，吃完主餐想加點什麼一次看。",
+   "date": "2026-12-31T08:48:00+08:00",
+   "tags": [
+    "甜品",
+    "飲品",
+    "菜單"
+   ],
+   "url": "/blog/posts/donpinxiang-dessert-drinks-guide/"
+  },
+  {
+   "slug": "donpinxiang-sides-fried-guide",
+   "title": "炸物與小菜怎麼搭？丼品香配菜推薦整理",
+   "summary": "整理丼品香的炸物、小菜與例湯品項與官網描述，依想吃的口感幫你搭配主餐，也說明點餐方式。",
+   "date": "2026-12-31T08:42:00+08:00",
+   "tags": [
+    "炸物",
+    "小菜",
+    "菜單"
+   ],
+   "url": "/blog/posts/donpinxiang-sides-fried-guide/"
+  },
+  {
    "slug": "donpinxiang-curry-guide",
    "title": "咖哩飯怎麼選？丼品香咖哩飯與咖哩烏龍麵特色一次看",
    "summary": "整理丼品香 11 款咖哩飯與 2 款烏龍麵的特色與官網描述，依口味與口感幫你挑，也說明加購起司與點餐方式。",
