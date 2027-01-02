@@ -1,6 +1,31 @@
 {
  "posts": [
   {
+   "slug": "donpinxiang-first-time-order-guide",
+   "title": "第一次吃丼品香怎麼點？丼飯、咖哩飯與配菜搭配指南",
+   "summary": "第一次吃丼品香，可先選丼飯或咖哩飯，再依食量加點炸物、小菜與飲品，本文整理點餐順序與品項搭配。",
+   "date": "2027-01-02T08:51:00+08:00",
+   "tags": [
+    "點餐",
+    "菜單",
+    "新手"
+   ],
+   "url": "/blog/posts/donpinxiang-first-time-order-guide/"
+  },
+  {
+   "slug": "donpinxiang-banqiao-xinpu-store",
+   "title": "板橋新埔店門市介紹：12月19日開幕，地址與營業時間",
+   "summary": "板橋新埔店位於新北市板橋區莊敬路210號，營業時間 11:00–21:00，12 月 19 日（六）正式開幕，板橋區滿 600 元可外送。",
+   "date": "2027-01-02T08:45:00+08:00",
+   "tags": [
+    "板橋",
+    "門市",
+    "營業時間",
+    "開幕"
+   ],
+   "url": "/blog/posts/donpinxiang-banqiao-xinpu-store/"
+  },
+  {
    "slug": "donpinxiang-keelung-xinfeng-store",
    "title": "基隆新豐店門市介紹：地址、營業時間與外送",
    "summary": "基隆新豐店位於基隆市中正區新豐街283號，營業時間 11:00–21:00，基隆中正區滿 600 元可外送。",
